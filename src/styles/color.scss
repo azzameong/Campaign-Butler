@@ -1,0 +1,17 @@
+// Color styles
+$color-primary: #D42E4A;
+$color-secondary: #C1D3FE;
+$color-neutral-white: #FFFFFF;
+
+// Example usage
+.primary-text {
+  color: $color-primary;
+}
+
+.secondary-text {
+  color: $color-secondary;
+}
+
+.neutral-white-text {
+  color: $color-neutral-white;
+}

@@ -1,0 +1,89 @@
+@use "./typography.scss";
+@use "./color.scss";
+@use "./button.scss";
+
+:root {
+  --font-family: "Schibsted Grotesk", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  overscroll-behavior: none;
+  overscroll-behavior-y: none;
+  font-size: 16px;
+  font-family: "Schibsted Grotesk", sans-serif;
+}
+
+/* Layout grid utama */
+.container {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  margin: 0 100px;
+  max-width: 1440px;
+  gap: 20px;
+}
+.col-12 {
+  grid-column: span 12;
+}
+.col-8 {
+  grid-column: span 8;
+}
+.col-6 {
+  grid-column: span 6;
+}
+.col-4 {
+  grid-column: span 4;
+}
+.col-3 {
+  grid-column: span 3;
+}
+.col-1 {
+  grid-column: span 1;
+}
+
+/* === Tablet (481px – 768px) === */
+@media (max-width: 768px) {
+  :root {
+    font-size: 14px;
+  }
+  .container {
+    grid-template-columns: repeat(8, 1fr);
+    margin: 0 40px;
+    gap: 16px;
+  }
+  .col-6,
+  .col-4,
+  .col-3 {
+    grid-column: span 4;
+  }
+  .col-12,
+  .col-8 {
+    grid-column: span 8;
+  }
+}
+
+/* === Mobile (≤480px) === */
+@media (max-width: 480px) {
+  :root {
+    font-size: 12px;
+  }
+  .container {
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 24px;
+    gap: 12px;
+  }
+  .col-6,
+  .col-4 {
+    grid-column: span 2;
+  }
+  [class^="col-"]:not(.col-6, .col-4) {
+    grid-column: span 4;
+  }
+}

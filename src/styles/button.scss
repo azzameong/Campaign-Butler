@@ -1,0 +1,59 @@
+$font-family: 'Schibsted Grotesk', sans-serif;
+$font-weight: 600;
+$font-size: 21px;
+
+$color-primary: #D42E4A;
+$color-neutral-white: #FFFFFF;
+
+// Button 1: Background color-primary, border 5px, teks putih, icon anchor-white.png
+.button-primary {
+  display: inline-flex;
+  align-items: center;
+  background: $color-primary;
+  color: $color-neutral-white;
+  border: 5px solid $color-primary;
+  font-family: $font-family;
+  font-weight: $font-weight;
+  font-size: $font-size;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  gap: 8px;
+  height: 51px; // tinggi button
+
+  &::after {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background: url('/icon/anchor-white.png') no-repeat center/contain;
+    margin-left: 8px;
+  }
+}
+
+// Button 2: Border putih, tanpa background, teks putih, icon anchor-red.png
+.button-outline {
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  color: $color-neutral-white;
+  border: 5px solid $color-neutral-white;
+  font-family: $font-family;
+  font-weight: $font-weight;
+  font-size: $font-size;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  gap: 8px;
+  height: 51px; // tinggi button
+
+  &::after {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background: url('/icon/anchor-red.png') no-repeat center/contain;
+    margin-left: 8px;
+  }
+}
+
