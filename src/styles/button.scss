@@ -37,7 +37,7 @@ $color-neutral-white: #FFFFFF;
   align-items: center;
   background: transparent;
   color: $color-neutral-white;
-  border: 5px solid $color-neutral-white;
+  border: 2px solid $color-neutral-white;
   font-family: $font-family;
   font-weight: $font-weight;
   font-size: $font-size;
@@ -46,6 +46,32 @@ $color-neutral-white: #FFFFFF;
   cursor: pointer;
   gap: 8px;
   height: 51px; // tinggi button
+
+  &::after {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background: url('/icon/anchor-red.png') no-repeat center/contain;
+    margin-left: 8px;
+  }
+}
+
+// Button 3: Tanpa border, tanpa background, teks putih, icon anchor-red.png
+.button-noborder {
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  color: $color-neutral-white;
+  border: none;
+  font-family: $font-family;
+  font-weight: $font-weight;
+  font-size: $font-size;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  gap: 8px;
+  height: 51px;
 
   &::after {
     content: '';

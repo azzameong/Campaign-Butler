@@ -1,0 +1,14 @@
+@import '../../styles/color.scss';
+
+.heroContainer {
+  background: black;
+  background-size: 100% 100%;
+  color: #fff;
+  padding: 2rem 0;
+}
+
+.heroContainer2 {
+  background: $color-secondary;
+  color: #fff;
+  padding: 2rem 0;
+}

@@ -1,0 +1,46 @@
+.AccordionRoot {
+  width: 100%;
+}
+
+.AccordionItem {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.AccordionHeader {
+  margin: 0;
+}
+
+.AccordionTrigger {
+  width: 100%;
+  background: none;
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Schibsted Grotesk', sans-serif;
+  font-weight: 600;
+  font-size: 2.25rem; // h2 size
+  padding: 1rem 0;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-align: left;
+  color: #fff; // warna teks putih
+}
+
+.AccordionChevron {
+  margin-left: 1rem;
+  transition: transform 0.2s;
+}
+
+[data-state="open"] .AccordionChevron {
+  transform: rotate(180deg);
+}
+
+.AccordionContent {
+  font-family: 'Schibsted Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 1.5rem; // p size
+  padding: 0 0 1.5rem 0;
+  color: #fff; // warna teks putih
+}

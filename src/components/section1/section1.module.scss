@@ -1,0 +1,80 @@
+.section1 {
+  background: #000000;
+  color: #fff;
+  padding: 180px 0;
+  padding-left: 100px;
+  height: 120vh;
+  position: relative;
+  overflow: hidden;
+  border-bottom-right-radius: 120px; // tambahkan ini
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-image: url('../../images/section1.png');
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: auto 60%;
+    opacity: 0.6;
+    pointer-events: none;
+    z-index: 1;
+    border-bottom-right-radius: 120px; // agar gambar juga melengkung
+  }
+
+  // Pastikan konten di atas background
+  > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  h1 {
+    margin-bottom: 1rem;
+  }
+
+  p {
+    margin-bottom: 0;
+  }
+
+  p + p {
+    margin-top: 2rem;
+  }
+
+  input[type="text"] {
+    height: 51px;
+    font-family: 'Schibsted Grotesk', sans-serif;
+    font-weight: 500;
+    font-size: 1.5rem; // sama seperti p
+    padding: 4px 12px;
+    border-radius: 6px;
+    border: 1px solid #fff;
+    color: #231F20;
+    background: #fff;
+    margin-right: 12px;
+    outline: none;
+    box-sizing: border-box;
+  }
+
+  .buttonRow {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 100px;
+    margin-right: 100px;
+  }
+
+  .buttonGroup {
+    align-items: center;
+  }
+
+  .divider {
+    flex: 1;
+    height: 2px;
+    background: #e0e0e0; // atau warna sesuai desain
+    margin: 0 2rem;
+    border: none;
+  }
+}
