@@ -2,7 +2,7 @@ import style from "./section6.module.scss";
 
 function Section6() {
   return (
-    <div className="section6">
+    <div className={style.section6}>
       <div className={style.heroContainer}>
         <div className="container">
           <div className="col-8">
@@ -30,9 +30,9 @@ function Section6() {
           />
         </div>
       </div>
-      <div className={style.heroContainer2}>
+      <div className={`${style.heroContainer2} ${style.heroContainer2BlackText}`}>
         <div className="container">
-          <h1 className="col-12"> Serving Campaigns Nationwide</h1>
+          <h1 className="col-12" style={{ textAlign: "center" }}>Serving Campaigns Nationwide</h1>
           <div className="col-3">
             <img
               src="/images/section6-2.png"
@@ -77,38 +77,50 @@ function Section6() {
       <div className={style.heroContainer3}>
         <div className="container">
           <h1 className="col-12">Campaign Solutions for Every Budget</h1>
-          <div className="col-4">
-            <img
-              src="/images/section6-6.png"
-              alt="Section 6 Image"
-              style={{ width: "90px" }}
-            />
-            <h2> À La Carte Services</h2>
-            <p> Build your custom campaign toolkit Starting at $99/month</p>
-            <button className="button-outline"> See Option</button>
+          <div className={`col-4 ${style.card} ${style.cardBlue}`}>
+            <div className={style.cardImg}>
+              <img
+                src="/images/section6-6.png"
+                alt="Section 6 Image"
+                style={{ width: "90px" }}
+              />
+            </div>
+            <div className={style.cardContent}>
+              <h2> À La Carte Services</h2>
+              <p> Build your custom campaign toolkit Starting at $99/month</p>
+              <button className="button-outline-black"> See Option</button>
+            </div>
           </div>
-          <div className="col-4">
-            <img
-              src="/images/section6-7.png"
-              alt="Section 6 Image"
-              style={{ width: "90px" }}
-            />
-            <h2> Full Suite Package</h2>
-            <p>
-              Everything you need to launch and run a professional campaign
-              $500/month
-            </p>
-            <button className="button-primary">Get Started</button>
+          <div className={`col-4 ${style.card} ${style.cardBlack}`}>
+            <div className={style.cardImg}>
+              <img
+                src="/images/section6-7.png"
+                alt="Section 6 Image"
+                style={{ width: "90px" }}
+              />
+            </div>
+            <div className={style.cardContent}>
+              <h2> Full Suite Package</h2>
+              <p>
+                Everything you need to launch and run a professional campaign
+                $500/month
+              </p>
+              <button className="button-primary">Get Started</button>
+            </div>
           </div>
-          <div className="col-4">
-            <img
-              src="/images/section6-8.png"
-              alt="Section 6 Image"
-              style={{ width: "100px" }}
-            />
-            <h2>Custom Solutions</h2>
-            <p>For larger campaigns with specialized needs</p>
-            <button className="button-primary">Request Quote</button>
+          <div className={`col-4 ${style.card} ${style.cardBlue}`}>
+            <div className={style.cardImg}>
+              <img
+                src="/images/section6-8.png"
+                alt="Section 6 Image"
+                style={{ width: "100px" }}
+              />
+            </div>
+            <div className={style.cardContent}>
+              <h2>Custom Solutions</h2>
+              <p>For larger campaigns with specialized needs</p>
+              <button className="button-outline-black">Request Quote</button>
+            </div>
           </div>
         </div>
       </div>

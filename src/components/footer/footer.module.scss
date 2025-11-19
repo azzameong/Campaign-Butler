@@ -1,10 +1,10 @@
 .footer {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px 32px;
-  background: #222;
+  flex-direction: column;
+  align-items: stretch;
+  background: #000000;
   color: #fff;
+  padding-top: 100px;
 }
 
 .copyright {
@@ -21,4 +21,277 @@
   height: 24px;
   object-fit: contain;
   cursor: pointer;
+}
+
+.topSection {
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.left {
+  flex: 1;
+  min-width: 250px;
+}
+
+.left h1 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 0;
+}
+
+.left h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.bulletList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bulletList li {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.bulletIcon {
+  color: #D42E4A;
+  font-size: 18px;
+  margin-right: 12px;
+}
+
+.right {
+  flex: 1;
+  min-width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.input {
+  padding: 16px;
+  font-size: 20px;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  outline: none;
+  margin-bottom: 0;
+}
+
+.input::placeholder {
+  color: #fff;
+  opacity: 0.8;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: flex-start;
+  font-size: 17px;
+  color: #fff;
+  gap: 10px;
+  line-height: 1.4;
+}
+
+.checkbox {
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+}
+
+.launchButton {
+  background: #D42E4A;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 32px;
+  cursor: pointer;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+
+.launchButton:hover {
+  background: #b51e39;
+}
+
+.visibilitySection {
+  position: relative;
+  background: #182233; // navy
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 380px;
+  padding: 64px 0;
+  overflow: visible;
+}
+
+.visibilityImage {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 100%;
+  max-height: 420px;
+  z-index: 1;
+  object-fit: contain;
+  // Membuat gambar keluar dari section
+  transform: translateX(-20%);
+  pointer-events: none;
+}
+
+.visibilityContent {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  margin-right: 10vw;
+  color: #fff;
+  text-align: left;
+}
+
+.visibilityContent h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.visibilityContent p {
+  font-size: 22px;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.backToTop {
+  background: #D42E4A;
+  border: none;
+  border-radius: 5px;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  margin-top: 24px;
+}
+
+.backToTop:hover {
+  background: #b51e39;
+}
+
+.backToTop img {
+  width: 28px;
+  height: 28px;
+}
+
+.footerBottom {
+  margin-top: 32px;
+  width: 100%;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 48px;
+  align-items: flex-start;
+  gap: 32px;
+  position: relative;
+  padding: 48px 0 24px 0;
+}
+
+.footerLogo img {
+  width: 260px;
+  margin-bottom: 12px;
+}
+
+.footerLogo p {
+  font-size: 20px;
+  margin: 0;
+  color: #fff;
+}
+
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.footerLinks a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footerLinks a:hover {
+  color: #D42E4A;
+}
+
+.backToTop {
+  background: #D42E4A;
+  border: none;
+  border-radius: 5px;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.backToTop img {
+  width: 28px;
+  height: 28px;
+}
+
+.footerDivider {
+  border: none;
+  border-top: 1px solid #cfd8e6;
+  margin: 24px 0 16px 0;
+  width: 100%;
+}
+
+.footerCopyrightRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 22px;
+  color: #bfcbe6;
+  padding-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 22px;
+  color: #bfcbe6;
+}
+
+.footerBottom,
+.topSection,
+.visibilitySection {
+  padding-left: 100px;
+  padding-right: 100px;
 }
